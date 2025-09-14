@@ -2,10 +2,12 @@
 
 A compact, BASIC-flavored interpreter with Python-powered expressions.
 
+[Read the manual](manual/manual_pyretrobas.md) ·
+
 - Interpreter: `pyretrobas.py`
 - Samples: `sample/` (each has a matching `.expected`)
 - Test runner (5s timeout per program): `pyretrobas_test.py`
-- Full language guide: `manual/manual_pyretrobas.md` (PDF: `manual/manual_pyretrobas.pdf`)
+- Full language guide: [manual/manual_pyretrobas.md](manual/manual_pyretrobas.md)
 
 ## Features
 - Line-numbered programs, sequential execution
@@ -67,14 +69,11 @@ Subroutines (line-numbered):
 - Add expected output in `sample/<name>.bas.expected`
 - Validate with `python pyretrobas_test.py`
 
-## Docs and PDF
-- Read the full language guide at `manual/manual_pyretrobas.md`
-- A prebuilt PDF is included at `manual/manual_pyretrobas.pdf`
-- To generate your own PDF, consider Pandoc + LaTeX or VS Code "Markdown PDF" extension
+## Docs
+- Read the full language guide at [manual/manual_pyretrobas.md](manual/manual_pyretrobas.md)
 
 ## Roadmap (next ideas)
 - ELSE / ELSEIF, FOR STEP, WHILE/DO...LOOP, SELECT CASE
 - INPUT and file I/O
 - Inline trailing comments
 - Safer expression evaluator (less reliance on eval/exec)
-
