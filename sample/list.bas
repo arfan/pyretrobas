@@ -1,0 +1,5 @@
+10 LET A = [10, 20, 30]
+20 PRINT A[0]
+30 PRINT A[2]
+40 END
+

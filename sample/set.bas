@@ -1,0 +1,6 @@
+10 LET S = {1, 2, 3}
+20 PRINT S
+30 LET S.add(4)
+40 PRINT S
+50 END
+

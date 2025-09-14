@@ -1,0 +1,7 @@
+square=1
+inside subroutine, i = 1
+square=4
+inside subroutine, i = 2
+square=9
+inside subroutine, i = 3
+

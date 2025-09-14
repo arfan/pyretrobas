@@ -1,0 +1,8 @@
+10 DEF double(x)
+20 RETURN x * 2
+30 ENDDEF
+40 FOR I = 1 TO 3
+50 PRINT double(I)
+60 NEXT I
+70 END
+

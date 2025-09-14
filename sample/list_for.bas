@@ -1,0 +1,6 @@
+10 LET A = [1, 2, 3]
+20 FOR I = 0 TO 2
+30 PRINT A[I]
+40 NEXT I
+50 END
+

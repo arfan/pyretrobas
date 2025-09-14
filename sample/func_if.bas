@@ -1,0 +1,10 @@
+10 DEF is_even(n)
+20 RETURN n % 2 == 0
+30 ENDDEF
+40 FOR I = 1 TO 4
+50 IF is_even(I) THEN 80
+60 PRINT "odd"
+70 GOTO 90
+80 PRINT "even"
+90 NEXT I
+100 END
