@@ -5,7 +5,7 @@ A compact, BASIC-flavored interpreter with Python-powered expressions.
 - Interpreter: `pyretrobas.py`
 - Samples: `sample/` (each has a matching `.expected`)
 - Test runner (5s timeout per program): `pyretrobas_test.py`
-- Full language guide: `manual/manual_pyretrobas.md` (PDF: `manual/manual_pyretrobas.pdf`)
+- Full language guide: `manual/manual_pyretrobas.md`
 
 ## Features
 - Line-numbered programs, sequential execution
